@@ -30,17 +30,17 @@ export default function LandingPage() {
 			<PublicHeader />
 			<main>
 				<section className="relative overflow-hidden px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
-					<div className="absolute left-1/2 top-0 h-96 w-96 -translate-x-1/2 rounded-full bg-indigo-100/70 blur-3xl" />
+					<div className="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-indigo-100/50 blur-3xl" />
 					<div className="relative mx-auto max-w-4xl text-center">
-						<span className="inline-flex rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-600/10">
+						<span className="inline-flex rounded-full border border-indigo-100 bg-white px-3 py-1 text-xs font-semibold text-indigo-700 shadow-sm">
 							A calmer way to manage work
 						</span>
-						<h1 className="mt-6 text-4xl font-bold tracking-tight text-slate-950 sm:text-6xl">
+						<h1 className="mt-6 text-4xl font-bold tracking-[-0.04em] text-slate-950 sm:text-6xl sm:leading-[1.05]">
 							Plan projects. Ship tasks.
 							<br />
 							<span className="text-indigo-600">Stay in control.</span>
 						</h1>
-						<p className="mt-6 mx-auto max-w-2xl text-lg text-slate-600">
+						<p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
 							TaskFlow brings projects, deadlines, priorities, and progress into one clean workspace built for modern teams.
 						</p>
 						<div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -65,7 +65,7 @@ export default function LandingPage() {
 						{features.map(({ icon: Icon, title, text }) => (
 							<div
 								key={title}
-								className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+								className="rounded-xl border border-slate-200/90 bg-white p-6 shadow-[0_8px_24px_rgba(15,23,42,.04)] transition-transform hover:-translate-y-0.5"
 							>
 								<span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
 									<Icon className="h-5 w-5" />

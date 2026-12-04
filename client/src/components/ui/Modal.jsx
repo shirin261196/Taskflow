@@ -7,7 +7,7 @@ export default function Modal({ open, onClose, title, description, children, siz
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center px-3 py-3 sm:px-4 sm:py-8" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <button type="button" aria-label="Close modal" className="absolute inset-0 bg-slate-950/45 backdrop-blur-sm" onClick={onClose} />
-      <div className={`relative max-h-[calc(100vh-1.5rem)] w-full overflow-y-auto rounded-2xl bg-white shadow-2xl sm:max-h-[calc(100vh-4rem)] ${sizes[size]}`}>
+      <div className={`relative max-h-[calc(100vh-1.5rem)] w-full overflow-y-auto rounded-2xl border border-slate-200/80 bg-white shadow-[0_24px_64px_rgba(15,23,42,.22)] sm:max-h-[calc(100vh-4rem)] ${sizes[size]}`}>
         <div className="flex items-start justify-between border-b border-slate-200 px-5 py-4 sm:px-6">
           <div>
             <h2 id="modal-title" className="text-lg font-semibold text-slate-900">{title}</h2>

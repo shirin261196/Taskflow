@@ -69,7 +69,7 @@ export default function TasksPage() {
 
       {loading && !tasks.length ? <div className="flex min-h-52 items-center justify-center"><Spinner size="lg" /></div> : visible.length ? (
         <Card className="overflow-hidden"><div className="divide-y divide-slate-100">{visible.map((task) => (
-          <div key={task._id} className="grid gap-4 p-4 md:grid-cols-[minmax(0,1fr)_160px_140px_120px] md:items-center md:p-5">
+          <div key={task._id} className="grid gap-4 p-4 transition-colors hover:bg-slate-50/70 md:grid-cols-[minmax(0,1fr)_160px_140px_120px] md:items-center md:p-5">
             <div className="min-w-0"><div className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: task.project?.color || '#94A3B8' }} /><p className="truncate font-semibold text-slate-900">{task.title}</p></div><p className="mt-1 truncate text-sm text-slate-500">{task.project?.name || 'No project'} · {task.description || 'No description'}</p></div>
             <Select name={`status-${task._id}`} value={task.status} onChange={(event) => changeStatus(task, event.target.value)} aria-label={`Status for ${task.title}`}><option value="todo">To do</option><option value="in_progress">In progress</option><option value="completed">Completed</option></Select>
             <Badge tone={task.priority === 'high' ? 'rose' : task.priority === 'medium' ? 'amber' : 'slate'}>{task.priority} priority</Badge>

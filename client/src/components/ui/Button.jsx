@@ -2,7 +2,7 @@ import { Loader2 } from 'lucide-react';
 
 const VARIANT_CLASSES = {
   primary:
-    'bg-indigo-600 text-white hover:bg-indigo-700 focus-visible:ring-indigo-500 shadow-sm',
+    'bg-slate-950 text-white hover:bg-indigo-700 focus-visible:ring-indigo-500 shadow-[0_1px_2px_rgba(15,23,42,.16)]',
   secondary:
     'bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 focus-visible:ring-slate-400 shadow-sm',
   danger:

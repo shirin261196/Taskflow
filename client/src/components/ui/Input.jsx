@@ -35,7 +35,7 @@ export default function Input({
           name={name}
           type={inputType}
           aria-invalid={Boolean(error)}
-          className={`block w-full min-h-[42px] rounded-lg border bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition-colors focus:outline-none focus:ring-2 ${
+          className={`block w-full min-h-[42px] rounded-lg border bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 shadow-[0_1px_2px_rgba(15,23,42,.03)] transition-[border-color,box-shadow,background-color] focus:outline-none focus:ring-2 ${
             isPasswordField ? 'pr-10' : ''
           } ${
             error
